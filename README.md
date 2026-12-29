@@ -1,10 +1,5 @@
 # LLM-GMF (code name: KTGMF_LLM) — model code
 
-Model implementations accompanying the manuscript:
-
-> **Pretrained Language Model Enhanced Personalized Knowledge Tracing With Utilization of Educational Data**  
-> Yufeng Wang, Jiaxuan Wei, Jianhua Ma, and Qun Jin
-
 This is a **minimal model-code release**. It contains the six baseline models compared in the
 experiment section and the proposed **LLM-GMF** model (implemented under its development names
 `KTGMF_LLM` / `LLM-GMF`), together with the shared modules that these files import.
@@ -65,4 +60,4 @@ PY
   `llm_cache_dir`; the cache is produced offline and is not included here.
 - The six baselines and the LLM-GMF temporal branch build on the dynamic-link-classification
   setup of [DyGLib](https://github.com/yule-BUAA/DyGLib); we thank its authors.
-- This release is intended for research use. If you use the code, please cite the paper above.
+- This release is intended for research use. If you use the code, please cite the accompanying paper.
