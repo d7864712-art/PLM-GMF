@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.jsonl
+*.log
+data/
+processed_data/
+saved_models/
+saved_results/
+logs/
+.idea/
+.DS_Store
